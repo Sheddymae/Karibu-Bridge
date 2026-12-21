@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Karibu Bridge mark">
+  <title>Karibu Bridge</title>
+  <rect width="512" height="512" rx="112" fill="#FDFCF8"/>
+  <g transform="translate(16, 12) scale(3)">
+    <path d="M14 141 C 28 133, 42 149, 56 141 S 84 133, 98 141 S 126 149, 146 139" fill="none" stroke="#06817E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M14 152 C 28 144, 42 160, 56 152 S 84 144, 98 152 S 126 160, 146 150" fill="none" stroke="#06817E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <rect x="26" y="92" width="14" height="52" rx="6" fill="#06817E"/>
+    <rect x="120" y="92" width="14" height="52" rx="6" fill="#06817E"/>
+    <path d="M33 100 C 48 52, 112 52, 127 100" fill="none" stroke="#F2960F" stroke-width="11" stroke-linecap="round"/>
+    <g stroke="#06817E" stroke-linecap="round" fill="none">
+      <path d="M60 46 L 60 68" stroke-width="12"/>
+      <path d="M100 46 L 100 68" stroke-width="12"/>
+      <path d="M55 51 L 71 31" stroke-width="7"/>
+      <path d="M105 51 L 89 31" stroke-width="7"/>
+    </g>
+    <circle cx="60" cy="32" r="8.5" fill="#06817E"/>
+    <circle cx="100" cy="32" r="8.5" fill="#06817E"/>
+    <path d="M80 36.5 C 74 31.5, 67.5 25.5, 67.5 19 C 67.5 14, 71.5 10.5, 75.8 10.5 C 78.2 10.5, 80 12, 80 14 C 80 12, 81.8 10.5, 84.2 10.5 C 88.5 10.5, 92.5 14, 92.5 19 C 92.5 25.5, 86 31.5, 80 36.5 Z" fill="#F2960F"/>
+  </g>
+</svg>
